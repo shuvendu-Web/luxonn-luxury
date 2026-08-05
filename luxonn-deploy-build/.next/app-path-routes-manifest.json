@@ -1,0 +1,12 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/about/page": "/about",
+  "/collections/[id]/page": "/collections/[id]",
+  "/collections/page": "/collections",
+  "/contact/page": "/contact",
+  "/favicon.ico/route": "/favicon.ico",
+  "/page": "/",
+  "/services/page": "/services",
+  "/thank-you/page": "/thank-you"
+}

@@ -1,0 +1,78 @@
+/* From Uiverse.io by dylanharriscameron - adapted for Luxonn */ 
+.testimonial-card {
+  position: relative;
+  width: 100%;
+  height: auto;
+  min-height: 350px;
+  border-radius: 14px;
+  z-index: 1;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.testimonial-bg {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  right: 2px;
+  bottom: 2px;
+  z-index: 2;
+  background: rgba(10, 10, 10, 0.95);
+  backdrop-filter: blur(24px);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.testimonial-blob {
+  position: absolute;
+  z-index: 1;
+  top: 50%;
+  left: 50%;
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  background-color: #D4A95F; /* Luxonn Gold instead of red */
+  opacity: 1;
+  filter: blur(30px);
+  animation: blob-bounce 5s infinite ease;
+}
+
+@keyframes blob-bounce {
+  0% {
+    transform: translate(-100%, -100%) translate3d(0, 0, 0);
+  }
+
+  25% {
+    transform: translate(-100%, -100%) translate3d(100%, 0, 0);
+  }
+
+  50% {
+    transform: translate(-100%, -100%) translate3d(100%, 100%, 0);
+  }
+
+  75% {
+    transform: translate(-100%, -100%) translate3d(0, 100%, 0);
+  }
+
+  100% {
+    transform: translate(-100%, -100%) translate3d(0, 0, 0);
+  }
+}
+
+.testimonial-marquee {
+  display: flex;
+  gap: 2rem;
+  width: max-content;
+  animation: scroll-marquee 50s linear infinite;
+}
+
+.testimonial-marquee:hover {
+  animation-play-state: paused;
+}
+
+@keyframes scroll-marquee {
+  to {
+    transform: translateX(calc(-50% - 1rem));
+  }
+}
